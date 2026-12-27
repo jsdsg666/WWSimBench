@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "IT": 0.4730717000529694,
+  "MPC": 0,
+  "input_columns": [
+    "recent_n2o"
+  ],
+  "target_column": "n2o_15min"
+}
